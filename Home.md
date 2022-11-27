@@ -1,10 +1,14 @@
+# Web app
+
+The web instance is available [here](http://35.233.215.192/trip_planner_aquamarine).
+
 # Feature board
 
 |Feature |Status |Offline support|
 |-|-|-|
 |Nautical charts |Functional |Yes |
-|Tide predictions |Functional; TODO: nearby station selections, date picker, red text, time scrubber |Yes |
-|Location details |Planned November '22 |Planned |
+|Tide predictions |Functional; TODO: date picker, red text, time scrubber |Yes |
+|Location details |In progress (November '22) |Planned |
 |Compass |Planned December '22 |Yes |
 |Paddle tracking |Planned December '22 |Yes |
 |Measure distance |Planned January '22 |Yes |
