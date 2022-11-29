@@ -12,6 +12,7 @@
 |-|-|-|
 |Nautical charts |Functional |Yes (cached) |
 |Tide predictions |Functional; TODO: date picker, red text, time scrubber |Yes (cached) |
+|Current location |Functional on mobile |Yes |
 |Location details |In progress (November '22) |Planned |
 |Compass |Planned December '22 |Yes |
 |Paddle tracking |Planned December '22 |Yes |
