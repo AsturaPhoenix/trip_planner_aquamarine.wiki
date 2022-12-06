@@ -13,13 +13,14 @@ http://35.233.215.192/trip_planner_aquamarine
 |Nautical charts |Functional |Yes (cached) |
 |Tide predictions |Functional |Yes (cached) |
 |Current location |Functional on mobile |Yes |
-|Location details |Functional |Planned |
+|Location details |Functional |Some (more possible) |
 |Compass |In progress |Yes |
 |Paddle tracking |Planned December '22 |Yes |
 |AIS |Planned December '22 |No |
 |Measure distance |Planned January '22 |Yes |
 |[Magicseaweed integration](https://magicseaweed.com/docs/api/60/) |Planned January '22 |Planned |
 |AR AIS |Planned February '23 |No |
-|AR Location HUD |Planned February '23 |Planned |
+|AR location HUD |Planned February '23 |Planned |
+|AR nautical charts |Not prioritized |Yes (cached) |
 |Current model |Planned March '23 |Planned |
 
