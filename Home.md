@@ -13,7 +13,7 @@ http://35.233.215.192/trip_planner_aquamarine
 |-|-|-|
 |Nautical charts |Functional |Yes (cached) |
 |Tide predictions |Functional |Yes (cached) |
-|Current location |Functional |Yes |
+|GPS |Functional |Yes |
 |Location details |Functional |Some (more possible) |
 |Compass |In progress |Yes |
 |Paddle tracking |Planned December '22 |Yes |
