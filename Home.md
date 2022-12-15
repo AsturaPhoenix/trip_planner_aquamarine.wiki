@@ -5,7 +5,7 @@ http://35.233.215.192/trip_planner_aquamarine
 
 # Mobile
 
-https://user-images.githubusercontent.com/13222934/207753723-acdb9cd1-84fe-4e6e-9cfa-7ffea56596dd.mp4
+[![Screenshots](https://user-images.githubusercontent.com/13222934/205475718-7efa94d6-0bf4-421c-b540-b3a02fb69672.png)](https://user-images.githubusercontent.com/13222934/207753723-acdb9cd1-84fe-4e6e-9cfa-7ffea56596dd.mp4)
 
 # Feature board
 
