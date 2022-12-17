@@ -6,6 +6,7 @@ http://35.233.215.192/trip_planner_aquamarine
 # Mobile
 
 [![Screenshots](https://user-images.githubusercontent.com/13222934/205475718-7efa94d6-0bf4-421c-b540-b3a02fb69672.png)](https://user-images.githubusercontent.com/13222934/207753723-acdb9cd1-84fe-4e6e-9cfa-7ffea56596dd.mp4)
+![Compass screenshot](https://user-images.githubusercontent.com/13222934/208233909-90bd784d-47d7-4dad-90c6-1efa1429cdbe.png)
 
 # Feature board
 
