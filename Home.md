@@ -7,6 +7,7 @@ http://35.233.215.192/trip_planner_aquamarine
 
 [![Screenshots](https://user-images.githubusercontent.com/13222934/205475718-7efa94d6-0bf4-421c-b540-b3a02fb69672.png)](https://user-images.githubusercontent.com/13222934/207753723-acdb9cd1-84fe-4e6e-9cfa-7ffea56596dd.mp4)
 ![Compass screenshot](https://user-images.githubusercontent.com/13222934/208557679-8482d47f-a952-4a85-8271-61e8d6076593.png)
+![Screenshot_20221224-092253](https://user-images.githubusercontent.com/13222934/209454583-c5358304-c384-49f0-a816-f87447b7bc7d.png)
 
 # Feature board
 
@@ -18,7 +19,7 @@ http://35.233.215.192/trip_planner_aquamarine
 |Location details |Functional |Some (more possible) |
 |Compass |In progress |Yes |
 |Paddle tracking |Planned December '22 |Yes |
-|AIS |Planned December '22 |No |
+|AIS |Planned January '22 |No |
 |Measure distance |Planned January '22 |Yes |
 |[Magicseaweed integration](https://magicseaweed.com/docs/api/60/) |Planned January '22 |Planned |
 |AR AIS |Planned February '23 |No |
