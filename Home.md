@@ -20,9 +20,9 @@ http://35.233.215.192/trip_planner_aquamarine
 |Compass |Functional |Yes |
 |AR location HUD |Pseudo-AR functional; full AR February '23 |Yes |
 |Paddle tracking |In progress |Yes |
-|AIS |Planned January '22 |No |
-|Measure distance |Planned January '22 |Yes |
-|[Magicseaweed integration](https://magicseaweed.com/docs/api/60/) |Planned January '22 |Planned |
+|AIS |Planned January '23 |No |
+|Measure distance |Planned January '23 |Yes |
+|[Magicseaweed integration](https://magicseaweed.com/docs/api/60/) |Planned February '23 |Planned |
 |AR AIS |Planned February '23 |No |
 |AR nautical charts |Not prioritized |Yes (cached) |
 |Current model |Planned March '23 |Planned |
