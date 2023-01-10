@@ -1,13 +1,13 @@
 # Web app
 
-[![image](https://user-images.githubusercontent.com/13222934/205475181-febd428c-f245-4a71-85b1-1f38abb2710b.png)](http://35.233.215.192/trip_planner_aquamarine)
+[![Web](https://user-images.githubusercontent.com/13222934/211626676-3dc76aed-cfb6-4c9f-87d3-8cfa017bda36.png)](http://35.233.215.192/trip_planner_aquamarine)
 http://35.233.215.192/trip_planner_aquamarine
 
 # Mobile
 
-[![Screenshots](https://user-images.githubusercontent.com/13222934/205475718-7efa94d6-0bf4-421c-b540-b3a02fb69672.png)](https://user-images.githubusercontent.com/13222934/207753723-acdb9cd1-84fe-4e6e-9cfa-7ffea56596dd.mp4)
-![Compass screenshot](https://user-images.githubusercontent.com/13222934/208557679-8482d47f-a952-4a85-8271-61e8d6076593.png)
-![Screenshot_20221224-092253](https://user-images.githubusercontent.com/13222934/209454583-c5358304-c384-49f0-a816-f87447b7bc7d.png)
+[![Mobile, portrait](https://user-images.githubusercontent.com/13222934/211628028-f0fd8a9e-372a-4ccc-a627-908b09c41256.png)![Mobile, landscape](https://user-images.githubusercontent.com/13222934/211628022-c024a26b-a864-4063-889d-9593e0b83777.png)](https://user-images.githubusercontent.com/13222934/207753723-acdb9cd1-84fe-4e6e-9cfa-7ffea56596dd.mp4)
+![Compass screenshot](https://user-images.githubusercontent.com/13222934/211628030-25b65c3b-dcb8-425c-b2f4-1ba936336e92.png)
+![Pseudo-AR](https://user-images.githubusercontent.com/13222934/209454583-c5358304-c384-49f0-a816-f87447b7bc7d.png)
 
 # Feature board
 
