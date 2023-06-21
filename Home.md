@@ -1,7 +1,7 @@
 # Web app
 
-[![Web](https://user-images.githubusercontent.com/13222934/211626676-3dc76aed-cfb6-4c9f-87d3-8cfa017bda36.png)](http://35.233.215.192/trip_planner_aquamarine)
-http://35.233.215.192/trip_planner_aquamarine
+[![Web](https://user-images.githubusercontent.com/13222934/211626676-3dc76aed-cfb6-4c9f-87d3-8cfa017bda36.png)](http://34.83.198.158/trip_planner_aquamarine)
+http://34.83.198.158/trip_planner_aquamarine
 
 # Mobile
 
@@ -19,11 +19,11 @@ http://35.233.215.192/trip_planner_aquamarine
 |Location details |Functional |Some (more possible) |
 |Compass |Functional |Yes |
 |AR location HUD |Pseudo-AR functional; full AR not prioritized |Yes |
-|Paddle tracking |In progress |Yes |
-|AIS |Planned April '23 |No |
-|Measure distance |Planned April '23 |Yes |
-|Current model |Planned May '23 |Planned |
-|[Magicseaweed integration](https://magicseaweed.com/docs/api/60/) |Planned June '23 |Planned |
+|Current model |In progress |Planned |
+|Paddle tracking |In progress; planned after release |Yes |
+|AIS |Planned after release |No |
+|Measure distance |Planned after release |Yes |
+|[Magicseaweed integration](https://magicseaweed.com/docs/api/60/) |Planned after release |Planned |
 |AR AIS |Not prioritized |No |
 |AR nautical charts |Not prioritized |Yes (cached) |
 
