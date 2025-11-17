@@ -1,7 +1,6 @@
 # Web app
 
-[![Web](https://user-images.githubusercontent.com/13222934/211626676-3dc76aed-cfb6-4c9f-87d3-8cfa017bda36.png)](http://34.83.198.158/trip_planner_aquamarine)
-http://34.83.198.158/trip_planner_aquamarine
+![Web](https://user-images.githubusercontent.com/13222934/211626676-3dc76aed-cfb6-4c9f-87d3-8cfa017bda36.png)
 
 # Mobile
 
